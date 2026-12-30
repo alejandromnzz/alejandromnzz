@@ -1,16 +1,19 @@
-## Hi there 👋
+# ¡Hola! Soy Alejandro Muñoz 👋
 
-<!--
-**alejandromnzz/alejandromnzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **1º de Desarrollo de Aplicaciones Multiplataforma (DAM)** en Zaragoza. Me gusta aprender construyendo aplicaciones reales que resuelven problemas del día a día, desde el diseño de la interfaz hasta la base de datos.
 
-Here are some ideas to get you started:
+### 🛠️ Tecnologías y herramientas
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Entorno de trabajo
+* **IDEs / Editores:** IntelliJ IDEA y Visual Studio Code
+* **Control de versiones:** Git & GitHub
+
+### 📫 Contacto
+* **Email:** alejandrolaestrella@gmail.com
+* **Ubicación:** Zaragoza, España
